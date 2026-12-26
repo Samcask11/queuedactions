@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "queuedactions",
+	"version": "${mod_version}",
+	"name": "QueuedActions",
+	"description": "Samcask's minimalist library for queueing actions in Minecraft mods",
+	"authors": [
+		"Samcask"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": {
+      "64": "assets/queuedactions/icon_64.png",
+      "128": "assets/queuedactions/icon_128.png",
+      "256": "assets/queuedactions/icon_256.png",
+      "512": "assets/queuedactions/icon_512.png"
+    },
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.samcask.queuedactions.QueuedActions"
+		]
+	},
+	"mixins": [],
+	"depends": {
+      "fabricloader": ">=${loader_version}",
+      "minecraft": "~${minecraft_version}",
+      "java": ">=${java_version}",
+      "fabric-api": "*"
+    }
+}
