@@ -1,0 +1,5 @@
+jdk:
+  - openjdk25
+
+before_install:
+  - git config --global --add safe.directory /build
