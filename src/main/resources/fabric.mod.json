@@ -13,6 +13,7 @@
 	},
 	"license": "CC0-1.0",
 	"icon": {
+      "32": "assets/queuedactions/icon_32.png",
       "64": "assets/queuedactions/icon_64.png",
       "128": "assets/queuedactions/icon_128.png",
       "256": "assets/queuedactions/icon_256.png",
